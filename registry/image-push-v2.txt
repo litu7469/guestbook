@@ -1,0 +1,5 @@
+docker build -t guestbook:v2 docker/v2
+
+docker tag guestbook:v2 us.icr.io/YOUR_NAMESPACE/guestbook:v2
+
+docker push us.icr.io/YOUR_NAMESPACE/guestbook:v2
